@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Temporal case file: Saloni Pandey</title>
+  <desc id="desc">Variant case file header for Saloni Pandey, aspiring data analyst and B.Tech CSE student, open to internships. A gold clock and a timeline that branches into data analytics.</desc>
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#e8ece8" opacity="0.025"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <line id="tick" x1="1010" y1="90" x2="1010" y2="104" stroke="#ceb183" stroke-width="3" stroke-linecap="round"/>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace; }
+    .serif { font-family: Georgia, "Times New Roman", "DejaVu Serif", serif; }
+    .spin { transform-origin: 1010px 170px; animation: spin 24s linear infinite; }
+    .spin-slow { transform-origin: 1010px 170px; animation: spin 90s linear infinite reverse; }
+    .branch { stroke-dasharray: 7 6; animation: flow 1.4s linear infinite; }
+    .pulse { animation: pulse 2.6s ease-in-out infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes flow { to { stroke-dashoffset: -13; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) { .spin, .spin-slow, .branch, .pulse { animation: none; } }
+  </style>
+
+  <!-- background -->
+  <rect width="1200" height="330" rx="16" fill="#101c19"/>
+  <rect width="1200" height="330" rx="16" fill="url(#scan)"/>
+  <circle cx="1010" cy="170" r="130" fill="#68b692" opacity="0.10" filter="url(#glow)"/>
+
+  <!-- file borders -->
+  <rect x="16" y="16" width="1168" height="298" rx="10" fill="none" stroke="#ceb183" stroke-width="1.5"/>
+  <rect x="24" y="24" width="1152" height="282" rx="7" fill="none" stroke="#ceb183" stroke-width="1" opacity="0.35"/>
+
+  <!-- header labels -->
+  <text x="72" y="62" class="mono" font-size="13" letter-spacing="3" fill="#ceb183">TEMPORAL CASE FILE · NO. SP-2026</text>
+  <text x="1128" y="62" class="mono" font-size="13" letter-spacing="3" fill="#ceb183" text-anchor="end">CLASSIFICATION: VARIANT</text>
+
+  <!-- stamp -->
+  <g transform="rotate(-5 724 64)" opacity="0.9">
+    <rect x="614" y="44" width="220" height="40" rx="4" fill="none" stroke="#68b692" stroke-width="2"/>
+    <rect x="619" y="49" width="210" height="30" rx="2" fill="none" stroke="#68b692" stroke-width="1" opacity="0.45"/>
+    <text x="724" y="69" class="mono" font-size="13" font-weight="700" letter-spacing="2" fill="#68b692" text-anchor="middle">OPEN TO INTERNSHIPS</text>
+  </g>
+
+  <!-- identity -->
+  <text x="72" y="150" class="serif" font-size="62" font-weight="700" letter-spacing="2" fill="#e8ece8">SALONI PANDEY</text>
+  <text x="72" y="190" class="mono" font-size="18" letter-spacing="3" fill="#68b692">ASPIRING DATA ANALYST · B.TECH CSE</text>
+  <text x="72" y="220" class="mono" font-size="15" fill="#b9c6be">Turning business questions into SQL, and results into plain language.</text>
+
+  <!-- branching timeline -->
+  <line x1="72" y1="270" x2="880" y2="270" stroke="#ceb183" stroke-width="2" opacity="0.75"/>
+  <path class="branch" d="M470 270 C 540 270, 560 248, 630 248 H 880" fill="none" stroke="#68b692" stroke-width="2.5" filter="url(#soft)"/>
+  <circle cx="470" cy="270" r="9" fill="none" stroke="#68b692" stroke-width="1.5" class="pulse"/>
+  <circle cx="470" cy="270" r="4.5" fill="#ceb183"/>
+  <circle cx="880" cy="270" r="3.5" fill="#ceb183" opacity="0.75"/>
+  <circle cx="880" cy="248" r="4.5" fill="#68b692"/>
+  <text x="72" y="292" class="mono" font-size="10" letter-spacing="2" fill="#b9c6be" opacity="0.75">MAIN TIMELINE</text>
+  <text x="482" y="292" class="mono" font-size="10" letter-spacing="2" fill="#ceb183" opacity="0.85">NEXUS POINT</text>
+  <text x="640" y="238" class="mono" font-size="10" letter-spacing="2" fill="#68b692">BRANCH · DATA ANALYTICS</text>
+
+  <!-- clock -->
+  <circle cx="1010" cy="170" r="100" fill="none" stroke="#68b692" stroke-width="2" stroke-dasharray="2 10" opacity="0.7" class="spin-slow"/>
+  <circle cx="1010" cy="170" r="88" fill="#13241f" stroke="#ceb183" stroke-width="2"/>
+  <circle cx="1010" cy="170" r="82" fill="none" stroke="#ceb183" stroke-width="5" stroke-dasharray="1.2 7.596" opacity="0.45"/>
+  <circle cx="1010" cy="170" r="66" fill="none" stroke="#ceb183" stroke-width="1" opacity="0.3"/>
+  <g>
+    <use href="#tick"/>
+    <use href="#tick" transform="rotate(30 1010 170)"/>
+    <use href="#tick" transform="rotate(60 1010 170)"/>
+    <use href="#tick" transform="rotate(90 1010 170)"/>
+    <use href="#tick" transform="rotate(120 1010 170)"/>
+    <use href="#tick" transform="rotate(150 1010 170)"/>
+    <use href="#tick" transform="rotate(180 1010 170)"/>
+    <use href="#tick" transform="rotate(210 1010 170)"/>
+    <use href="#tick" transform="rotate(240 1010 170)"/>
+    <use href="#tick" transform="rotate(270 1010 170)"/>
+    <use href="#tick" transform="rotate(300 1010 170)"/>
+    <use href="#tick" transform="rotate(330 1010 170)"/>
+  </g>
+  <text x="1010" y="216" class="mono" font-size="9" letter-spacing="3" fill="#ceb183" opacity="0.7" text-anchor="middle">QUERY TIME</text>
+  <line x1="1010" y1="170" x2="1010" y2="124" stroke="#ceb183" stroke-width="4" stroke-linecap="round" transform="rotate(300 1010 170)"/>
+  <g class="spin">
+    <line x1="1010" y1="178" x2="1010" y2="106" stroke="#68b692" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="1010" cy="170" r="6" fill="#ceb183"/>
+  <circle cx="1010" cy="170" r="2.5" fill="#101c19"/>
+
+  <text x="1128" y="292" class="mono" font-size="10" letter-spacing="2" fill="#b9c6be" opacity="0.6" text-anchor="end">FILE 01 / 01</text>
+</svg>
